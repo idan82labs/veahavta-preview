@@ -1,0 +1,13 @@
+{
+ "handle": "lev-pendant",
+ "metal": "14K Yellow",
+ "frames": 48,
+ "sizes": [
+  720,
+  1400
+ ],
+ "still": "still.webp",
+ "pattern": "{size}/{nn}.webp",
+ "background": "transparent",
+ "turn": "counter-clockwise from above, frame 0 = front"
+}
